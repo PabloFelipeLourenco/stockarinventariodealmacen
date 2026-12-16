@@ -19,6 +19,9 @@ class InventoryReport extends InventoryLayout {
 
   @override
   List<pw.Widget> buildContent() {
+    final units = products.fold<int>(0, (sum, p) => sum + p.stock);
+    final low = products.where((p) => p.lowStock).length;
+    final value = products.fold<int>(0, (sum, p) => sum + p.valueCents);
     return [
       pw.Text('Inventario de ejemplo (precios de prueba).',
           style: const pw.TextStyle(fontSize: 9)),
@@ -31,6 +34,9 @@ class InventoryReport extends InventoryLayout {
       pw.SizedBox(height: 15),
       summaryBox({
         'Número de productos': '${products.length}',
+        'Unidades totales': '$units',
+        'Productos con stock bajo': '$low',
+        'Valor total del inventario': money(value),
       }),
     ];
   }
