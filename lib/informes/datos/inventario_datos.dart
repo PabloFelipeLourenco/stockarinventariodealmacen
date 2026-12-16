@@ -14,3 +14,9 @@ const products = [
   Product('P10', 'Alicates', 'Herramientas', 100, 9.75, 5),
 ];
 
+List<Product> filterProducts(String category, bool lowOnly) {
+  return products.where((p) {
+    return (category == 'Todas' || p.category == category) &&
+        (!lowOnly || p.lowStock);
+  }).toList();
+}
