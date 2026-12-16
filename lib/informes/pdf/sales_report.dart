@@ -72,6 +72,8 @@ class SalesReport extends ReportTemplate {
         'Líneas de venta': '${summary.lines}',
         'Unidades': '${summary.units}',
         'Base imponible': money(summary.baseCents),
+        'IVA (21 %)': money(summary.vatCents),
+        'Total con IVA': money(summary.totalCents),
       }),
     ];
   }

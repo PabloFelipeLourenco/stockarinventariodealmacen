@@ -43,4 +43,6 @@ class SalesSummary {
   int get lines => sales.length;
   int get units => sales.fold(0, (sum, s) => sum + s.units);
   int get baseCents => sales.fold(0, (sum, s) => sum + s.amountCents);
+  int get vatCents => (baseCents * 21 / 100).round();
+  int get totalCents => baseCents + vatCents;
 }
