@@ -2,6 +2,7 @@ import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 import '../modelos/sales_summary.dart';
 import 'report_template.dart';
+import 'sales_chart.dart';
 
 class SalesReport extends ReportTemplate {
   final SalesSummary summary;
@@ -27,6 +28,11 @@ class SalesReport extends ReportTemplate {
       if (groups.isEmpty)
         pw.Text('No hay ventas en el periodo seleccionado.')
       else ...[
+        pw.Text('Importe por categoría (sin IVA)',
+            style: pw.TextStyle(fontSize: 13, fontWeight: pw.FontWeight.bold)),
+        for (var i = 0; i < groups.length; i += 5)
+          salesChart(groups.skip(i).take(5).toList(), groups.first.amountCents),
+        pw.SizedBox(height: 12),
         for (final group in groups) ...[
           pw.NewPage(freeSpace: 100),
           pw.Container(
