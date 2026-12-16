@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:pdf/pdf.dart';
 import 'package:printing/printing.dart';
-import '../pdf/inventory_layout.dart';
+import '../pdf/report_template.dart';
 
 class ReportPreview extends StatelessWidget {
-  final InventoryLayout report;
+  final ReportTemplate report;
   final String filename;
 
   const ReportPreview({super.key, required this.report, required this.filename});

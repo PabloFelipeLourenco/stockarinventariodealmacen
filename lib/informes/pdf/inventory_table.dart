@@ -1,7 +1,7 @@
 import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 import '../modelos/product.dart';
-import 'inventory_layout.dart';
+import 'report_template.dart';
 
 const inventoryHeaders = [
   'Código', 'Producto', 'Categoría', 'Stock', 'Mín.', 'Precio', 'Valor'

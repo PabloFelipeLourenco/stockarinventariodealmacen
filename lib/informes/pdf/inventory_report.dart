@@ -1,9 +1,9 @@
 import 'package:pdf/widgets.dart' as pw;
 import '../modelos/product.dart';
 import 'inventory_table.dart';
-import 'inventory_layout.dart';
+import 'report_template.dart';
 
-class InventoryReport extends InventoryLayout {
+class InventoryReport extends ReportTemplate {
   final List<Product> products;
   final String category;
   final bool lowOnly;

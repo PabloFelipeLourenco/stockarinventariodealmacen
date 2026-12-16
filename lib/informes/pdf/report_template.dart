@@ -10,7 +10,7 @@ String money(int cents) => NumberFormat.currency(
 
 String day(DateTime date) => DateFormat('dd/MM/yyyy', 'es_ES').format(date);
 
-abstract class InventoryLayout {
+abstract class ReportTemplate {
   String get title;
   String get subtitle;
   List<pw.Widget> buildContent();
