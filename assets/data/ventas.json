@@ -1,0 +1,98 @@
+[
+  {
+    "fecha": "2027-01-03T10:15:00",
+    "cliente": "Cliente A",
+    "producto": "Tornillo M6",
+    "categoria": "Tornillería",
+    "unidades": 40,
+    "precioUnitario": 0.15
+  },
+  {
+    "fecha": "2027-01-05T12:00:00",
+    "cliente": "Cliente B",
+    "producto": "Cable 1.5mm",
+    "categoria": "Electricidad",
+    "unidades": 25,
+    "precioUnitario": 0.8
+  },
+  {
+    "fecha": "2027-01-09T09:30:00",
+    "cliente": "Cliente C",
+    "producto": "Martillo",
+    "categoria": "Herramientas",
+    "unidades": 8,
+    "precioUnitario": 12.5
+  },
+  {
+    "fecha": "2027-01-12T16:30:00",
+    "cliente": "Cliente D",
+    "producto": "Enchufe",
+    "categoria": "Electricidad",
+    "unidades": 10,
+    "precioUnitario": 4.25
+  },
+  {
+    "fecha": "2027-01-15T11:00:00",
+    "cliente": "Cliente A",
+    "producto": "Tuerca M6",
+    "categoria": "Tornillería",
+    "unidades": 60,
+    "precioUnitario": 0.1
+  },
+  {
+    "fecha": "2027-01-18T13:00:00",
+    "cliente": "Cliente E",
+    "producto": "Alicates",
+    "categoria": "Herramientas",
+    "unidades": 6,
+    "precioUnitario": 9.75
+  },
+  {
+    "fecha": "2027-01-21T17:15:00",
+    "cliente": "Cliente B",
+    "producto": "Interruptor",
+    "categoria": "Electricidad",
+    "unidades": 12,
+    "precioUnitario": 3.5
+  },
+  {
+    "fecha": "2027-01-25T10:00:00",
+    "cliente": "Cliente C",
+    "producto": "Arandela M6",
+    "categoria": "Tornillería",
+    "unidades": 200,
+    "precioUnitario": 0.05
+  },
+  {
+    "fecha": "2027-01-31T18:30:00",
+    "cliente": "Cliente D",
+    "producto": "Destornillador",
+    "categoria": "Herramientas",
+    "unidades": 5,
+    "precioUnitario": 6.9
+  },
+  {
+    "fecha": "2027-02-01T00:00:00",
+    "cliente": "Cliente E",
+    "producto": "Martillo",
+    "categoria": "Herramientas",
+    "unidades": 4,
+    "precioUnitario": 12.5
+  },
+  {
+    "fecha": "2027-02-04T10:30:00",
+    "cliente": "Cliente A",
+    "producto": "Tornillo M8",
+    "categoria": "Tornillería",
+    "unidades": 80,
+    "precioUnitario": 0.2
+  },
+  {
+    "fecha": "2027-02-10T12:45:00",
+    "cliente": "Cliente B",
+    "producto": "Cable 1.5mm",
+    "categoria": "Electricidad",
+    "unidades": 40,
+    "precioUnitario": 0.8
+  }
+]
