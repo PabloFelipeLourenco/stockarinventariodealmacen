@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:intl/date_symbol_data_local.dart';
+import 'informes/pantallas/menu_informes.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:stockar/l10n/app_localizations.dart';
 import 'package:provider/provider.dart';
@@ -84,6 +85,7 @@ class StockArApp extends StatelessWidget {
               '/movimientos': (context) => const MovimientosPantalla(),
               '/nuevo-movimiento-voz': (context) => const NuevoMovimientoVozPantalla(),
               '/alertas-stock': (context) => const AlertasStockPantalla(),
+              '/informes': (context) => const MenuInformes(),
               '/ajustes': (context) => const AjustesPantalla(),
             },
           );

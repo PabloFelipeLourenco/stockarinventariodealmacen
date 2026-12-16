@@ -88,6 +88,15 @@ class PanelPantalla extends StatelessWidget {
             onTap: () => Navigator.pushNamed(context, '/alertas-stock'),
           ),
           ListTile(
+            leading: const Icon(Icons.picture_as_pdf),
+            title: Text(Localizations.localeOf(context).languageCode == 'es'
+                ? 'Informes' : 'Reports'),
+            onTap: () {
+              Navigator.pop(context);
+              Navigator.pushNamed(context, '/informes');
+            },
+          ),
+          ListTile(
             leading: const Icon(Icons.settings),
             title: Text(textos.ajustes),
             onTap: () => Navigator.pushNamed(context, '/ajustes'),
