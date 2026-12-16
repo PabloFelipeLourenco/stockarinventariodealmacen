@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import '../datos/sales_repository.dart';
 import 'inventory_screen.dart';
+import 'sales_screen.dart';
 
 class MenuInformes extends StatelessWidget {
   const MenuInformes({super.key});
@@ -18,7 +20,14 @@ class MenuInformes extends StatelessWidget {
             onTap: () => Navigator.push(context, MaterialPageRoute(
               builder: (_) => const InventoryScreen())),
           ),
-
+          ListTile(
+            leading: const Icon(Icons.bar_chart),
+            title: const Text('Informe de ventas'),
+            subtitle: const Text('Periodo, categorías e IVA'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.push(context, MaterialPageRoute(
+              builder: (_) => const SalesScreen(repository: AssetSalesRepository()))),
+          ),
         ],
       ),
     );
