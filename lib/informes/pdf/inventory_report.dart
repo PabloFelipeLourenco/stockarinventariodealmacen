@@ -29,7 +29,10 @@ class InventoryReport extends InventoryLayout {
       if (products.isEmpty)
         pw.Text('No hay productos que cumplan el filtro.')
       else ...[
-        inventoryTableBase(products),
+        inventoryTable(products),
+        pw.SizedBox(height: 5),
+        pw.Text('Filas rojas: stock inferior al mínimo.',
+          style: const pw.TextStyle(fontSize: 9)),
       ],
       pw.SizedBox(height: 15),
       summaryBox({
