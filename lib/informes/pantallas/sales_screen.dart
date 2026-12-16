@@ -50,7 +50,7 @@ class _SalesScreenState extends State<SalesScreen> {
         future: salesFuture,
         builder: (context, snapshot) {
           if (snapshot.connectionState != ConnectionState.done) {
-            return const Center(child: Semantics(liveRegion: true,
+            return Center(child: Semantics(liveRegion: true,
               child: Text('Cargando ventas...')));
           }
           if (snapshot.hasError) {

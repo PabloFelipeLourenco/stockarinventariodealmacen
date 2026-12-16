@@ -14,7 +14,7 @@ class CatalogoWidgetbook extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return WidgetbookApp.material(
+    return Widgetbook.material(
       directories: [
         WidgetbookCategory(
           name: 'Componentes StockAR',
