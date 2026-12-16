@@ -1,5 +1,16 @@
 import 'sale.dart';
 
+class SaleGroup {
+  final String category;
+  final List<Sale> sales;
+
+  SaleGroup(this.category, this.sales);
+
+  int get lines => sales.length;
+  int get units => sales.fold(0, (sum, s) => sum + s.units);
+  int get amountCents => sales.fold(0, (sum, s) => sum + s.amountCents);
+}
+
 class SalesSummary {
   final List<Sale> sales;
 
@@ -16,4 +27,20 @@ class SalesSummary {
     }).toList();
   }
 
+  List<SaleGroup> get groups {
+    final map = <String, List<Sale>>{};
+    for (final sale in sales) {
+      map.putIfAbsent(sale.category, () => []).add(sale);
+    }
+    final result = map.entries.map((e) => SaleGroup(e.key, e.value)).toList();
+    result.sort((a, b) {
+      final order = b.amountCents.compareTo(a.amountCents);
+      return order != 0 ? order : a.category.compareTo(b.category);
+    });
+    return result;
+  }
+
+  int get lines => sales.length;
+  int get units => sales.fold(0, (sum, s) => sum + s.units);
+  int get baseCents => sales.fold(0, (sum, s) => sum + s.amountCents);
 }
